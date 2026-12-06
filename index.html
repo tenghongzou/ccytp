@@ -45,7 +45,7 @@
 
       <h2>運作流程（How it works）</h2>
       <ol>
-        <li><strong>本機產生影片</strong>：在頻道擁有者的個人電腦本機以政府開放資料製作數據解說影片、縮圖與中繼資料（標題、說明、標籤等），並由頻道擁有者親自審核。</li>
+        <li><strong>本機產生影片</strong>：在頻道擁有者的個人電腦本機以政府開放資料製作數據解說影片、縮圖與中繼資料（標題、說明、標籤等），所有發布內容由頻道擁有者負責。</li>
         <li><strong>OAuth 2.0 本機授權</strong>：透過 Google OAuth 2.0 Installed App 流程，由頻道擁有者登入自己的 Google 帳號授權，權杖（<code>token.json</code>）僅儲存在本機。</li>
         <li><strong>上傳影片（<code>videos.insert</code>）</strong>：透過 YouTube Data API v3 的 <code>videos.insert</code>（可續傳上傳）將影片發布至頻道 <a href="https://www.youtube.com/@smallpoint6150" rel="noopener noreferrer">@smallpoint6150</a>。</li>
         <li><strong>設定縮圖（<code>thumbnails.set</code>）</strong>：透過 <code>thumbnails.set</code> 為剛上傳的影片套用自訂縮圖。</li>
@@ -60,7 +60,7 @@
 
       <h2>內容製作與資料來源</h2>
       <p>
-        本頻道的影片內容（包含腳本整理、圖表視覺化與語音旁白等流程）由 AI 協助製作，並由頻道擁有者審核後發布。影片所使用的統計與公開資料來源為<strong>台灣政府開放資料</strong>（Taiwan Government Open Data）。
+        本頻道的影片內容（包含腳本整理、圖表視覺化與語音旁白等流程）由 AI 協助製作，頻道擁有者對所有發布內容負責。影片所使用的統計與公開資料來源為<strong>台灣政府開放資料</strong>（Taiwan Government Open Data）。
       </p>
 
       <h2>資料隱私、合規與撤銷授權</h2>
@@ -105,7 +105,7 @@
 
       <h2>How It Works</h2>
       <ol>
-        <li><strong>Local Video Production</strong>: Data explainer videos, thumbnails, and metadata (titles, descriptions, tags) are generated locally on the channel owner's computer using public open datasets and reviewed by the owner prior to upload.</li>
+        <li><strong>Local Video Production</strong>: Data explainer videos, thumbnails, and metadata (titles, descriptions, tags) are generated locally on the channel owner's computer using public open datasets; the channel owner is responsible for all published content.</li>
         <li><strong>OAuth 2.0 Authorization</strong>: The channel owner authorizes their own Google account locally via the OAuth 2.0 Installed App flow. The resulting OAuth token (<code>token.json</code>) is stored exclusively on the local machine.</li>
         <li><strong>Video Upload (<code>videos.insert</code>)</strong>: The CLI uploads videos via YouTube Data API v3 <code>videos.insert</code> (resumable upload) directly to the owner's channel <a href="https://www.youtube.com/@smallpoint6150" rel="noopener noreferrer">@smallpoint6150</a>.</li>
         <li><strong>Custom Thumbnail (<code>thumbnails.set</code>)</strong>: The CLI applies a custom thumbnail to the uploaded video via <code>thumbnails.set</code>.</li>
@@ -120,7 +120,7 @@
 
       <h2>Content Creation &amp; Data Sources</h2>
       <p>
-        Video content (including script drafting, data visualization, and narration workflows) is produced with AI assistance and reviewed by the channel owner prior to publication. The underlying public datasets are sourced from <strong>Taiwan Government Open Data</strong>.
+        Video content (including script drafting, data visualization, and narration workflows) is produced with AI assistance; the channel owner is responsible for all published content. The underlying public datasets are sourced from <strong>Taiwan Government Open Data</strong>.
       </p>
 
       <h2>Privacy, Compliance &amp; Revoking Access</h2>
