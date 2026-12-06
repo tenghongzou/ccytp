@@ -141,7 +141,8 @@ p {
   margin-bottom: 14px;
 }
 
-ul {
+ul,
+ol {
   margin-top: 0;
   margin-bottom: 16px;
   padding-left: 22px;
